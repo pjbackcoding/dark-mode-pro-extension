@@ -1,0 +1,234 @@
+/* Dark Mode Pro - Comprehensive Dark Mode CSS */
+
+/* Universal dark mode with highest specificity */
+* {
+    background-color: #1a1a1a !important;
+    color: #ffffff !important;
+    border-color: #444444 !important;
+}
+
+/* Force dark backgrounds on all elements */
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center, dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend, table, caption,
+tbody, tfoot, thead, tr, th, td, article, aside,
+canvas, details, embed, figure, figcaption, footer,
+header, hgroup, menu, nav, output, ruby, section,
+summary, time, mark, audio, video {
+    background-color: #1a1a1a !important;
+    color: #ffffff !important;
+    border-color: #444444 !important;
+}
+
+/* Body and HTML root */
+body {
+    background-color: #1a1a1a !important;
+    color: #ffffff !important;
+    line-height: 1.6 !important;
+}
+
+/* Links */
+a, a:link, a:visited, a:hover, a:active {
+    color: #4da6ff !important;
+    text-decoration: none !important;
+}
+
+a:hover {
+    color: #66b3ff !important;
+    text-decoration: underline !important;
+}
+
+/* Form elements */
+input, textarea, select, button {
+    background-color: #2a2a2a !important;
+    color: #ffffff !important;
+    border: 1px solid #444444 !important;
+    border-radius: 4px !important;
+    padding: 8px 12px !important;
+}
+
+input:focus, textarea:focus, select:focus {
+    background-color: #333333 !important;
+    border-color: #4da6ff !important;
+    outline: none !important;
+    box-shadow: 0 0 0 2px rgba(77, 166, 255, 0.2) !important;
+}
+
+button {
+    background-color: #333333 !important;
+    color: #ffffff !important;
+    border: 1px solid #555555 !important;
+    cursor: pointer !important;
+    transition: background-color 0.2s !important;
+}
+
+button:hover {
+    background-color: #444444 !important;
+    border-color: #666666 !important;
+}
+
+/* Tables */
+table {
+    background-color: #2a2a2a !important;
+    border-collapse: collapse !important;
+    border: 1px solid #444444 !important;
+}
+
+th, td {
+    background-color: #2a2a2a !important;
+    color: #ffffff !important;
+    border: 1px solid #444444 !important;
+    padding: 8px 12px !important;
+}
+
+th {
+    background-color: #333333 !important;
+    font-weight: bold !important;
+}
+
+/* Code blocks */
+code, pre {
+    background-color: #2a2a2a !important;
+    color: #ffffff !important;
+    border: 1px solid #444444 !important;
+    border-radius: 4px !important;
+    font-family: 'Courier New', monospace !important;
+}
+
+code {
+    padding: 2px 4px !important;
+}
+
+pre {
+    padding: 12px !important;
+    overflow-x: auto !important;
+}
+
+/* Headers */
+h1, h2, h3, h4, h5, h6 {
+    color: #ffffff !important;
+    font-weight: bold !important;
+    line-height: 1.3 !important;
+}
+
+h1 { font-size: 2em !important; }
+h2 { font-size: 1.75em !important; }
+h3 { font-size: 1.5em !important; }
+h4 { font-size: 1.25em !important; }
+h5 { font-size: 1.125em !important; }
+h6 { font-size: 1em !important; }
+
+/* Lists */
+ul, ol {
+    background-color: transparent !important;
+}
+
+li {
+    color: #ffffff !important;
+}
+
+/* Images */
+img {
+    opacity: 0.9 !important;
+    filter: brightness(0.9) !important;
+    border-radius: 4px !important;
+}
+
+/* Common UI elements */
+.container, .wrapper, .main, .content, .page, .site,
+.app, .root, #root, #app, [class*="container"],
+[class*="wrapper"], [class*="main"], [class*="content"] {
+    background-color: #1a1a1a !important;
+    color: #ffffff !important;
+}
+
+.header, .footer, .sidebar, .nav, .navigation,
+.menu, .panel, .card, .box, .section {
+    background-color: #2a2a2a !important;
+    color: #ffffff !important;
+    border-color: #444444 !important;
+}
+
+/* Modals and overlays */
+.modal, .overlay, .popup, .dialog, .lightbox,
+.backdrop, .mask, .dimmer {
+    background-color: rgba(26, 26, 26, 0.95) !important;
+    color: #ffffff !important;
+}
+
+/* Dropdowns and menus */
+.dropdown, .select, .menu-item, .context-menu,
+.popover, .tooltip, .hint {
+    background-color: #2a2a2a !important;
+    color: #ffffff !important;
+    border-color: #444444 !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3) !important;
+}
+
+/* Force dark on inline styles */
+[style*="background-color: rgb(255, 255, 255)"],
+[style*="background-color: white"],
+[style*="background-color: #ffffff"],
+[style*="background-color: #fff"] {
+    background-color: #1a1a1a !important;
+}
+
+[style*="color: rgb(0, 0, 0)"],
+[style*="color: black"],
+[style*="color: #000000"],
+[style*="color: #000"] {
+    color: #ffffff !important;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+    width: 8px !important;
+}
+
+::-webkit-scrollbar-track {
+    background: #2a2a2a !important;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #555555 !important;
+    border-radius: 4px !important;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #666666 !important;
+}
+
+/* Firefox scrollbar */
+* {
+    scrollbar-width: thin !important;
+    scrollbar-color: #555555 #2a2a2a !important;
+}
+
+/* Selection colors */
+::selection {
+    background-color: #4da6ff !important;
+    color: #ffffff !important;
+}
+
+/* Focus states */
+:focus {
+    outline: 2px solid #4da6ff !important;
+    outline-offset: 2px !important;
+}
+
+/* Placeholder text */
+::placeholder {
+    color: #aaaaaa !important;
+    opacity: 1 !important;
+}
+
+/* Disabled states */
+:disabled {
+    background-color: #333333 !important;
+    color: #888888 !important;
+    cursor: not-allowed !important;
+}

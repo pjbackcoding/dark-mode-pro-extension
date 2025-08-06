@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dark Mode Pro - Options</title>
+    <link rel="stylesheet" href="options.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Dark Mode Pro - Advanced Settings</h1>
+        </header>
+        
+        <main>
+            <section class="settings-section">
+                <h2>Global Settings</h2>
+                <div class="setting-group">
+                    <label>
+                        <input type="checkbox" id="globalEnabled">
+                        Enable Dark Mode Globally
+                    </label>
+                </div>
+                
+                <div class="setting-group">
+                    <label for="defaultTheme">Default Theme:</label>
+                    <select id="defaultTheme">
+                        <option value="dark">Dark</option>
+                        <option value="amoled">AMOLED Black</option>
+                        <option value="sepia">Sepia</option>
+                        <option value="blue">Blue Dark</option>
+                    </select>
+                </div>
+            </section>
+            
+            <section class="settings-section">
+                <h2>Site Exclusions</h2>
+                <p>Add websites where you don't want dark mode applied:</p>
+                <div class="input-group">
+                    <input type="text" id="excludeInput" placeholder="example.com">
+                    <button id="addExcludeBtn">Add</button>
+                </div>
+                <ul id="excludeList" class="tag-list"></ul>
+            </section>
+            
+            <section class="settings-section">
+                <h2>Custom Site Settings</h2>
+                <p>Add custom CSS rules for specific websites:</p>
+                <div class="input-group">
+                    <input type="text" id="siteUrl" placeholder="example.com">
+                    <textarea id="customCSS" placeholder="body { background: #000 !important; }"></textarea>
+                    <button id="addCustomBtn">Add Custom Rules</button>
+                </div>
+                <div id="customSitesList" class="custom-sites"></div>
+            </section>
+            
+            <section class="settings-section">
+                <h2>Keyboard Shortcuts</h2>
+                <p>Current shortcut: <kbd>Ctrl+Shift+D</kbd> (or <kbd>Cmd+Shift+D</kbd> on Mac)</p>
+                <button id="configureShortcuts" class="btn">Configure Shortcuts</button>
+            </section>
+            
+            <section class="settings-section">
+                <h2>Advanced Filters</h2>
+                <div class="filter-controls">
+                    <div class="control-group">
+                        <label for="globalBrightness">Global Brightness</label>
+                        <input type="range" id="globalBrightness" min="50" max="150" value="100">
+                        <span id="globalBrightnessValue">100%</span>
+                    </div>
+                    
+                    <div class="control-group">
+                        <label for="globalContrast">Global Contrast</label>
+                        <input type="range" id="globalContrast" min="50" max="150" value="100">
+                        <span id="globalContrastValue">100%</span>
+                    </div>
+                    
+                    <div class="control-group">
+                        <label for="globalSepia">Global Sepia</label>
+                        <input type="range" id="globalSepia" min="0" max="100" value="0">
+                        <span id="globalSepiaValue">0%</span>
+                    </div>
+                    
+                    <div class="control-group">
+                        <label for="globalGrayscale">Global Grayscale</label>
+                        <input type="range" id="globalGrayscale" min="0" max="100" value="0">
+                        <span id="globalGrayscaleValue">0%</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <button id="saveBtn" class="btn primary">Save Settings</button>
+            <button id="resetAllBtn" class="btn secondary">Reset All</button>
+            <button id="exportBtn" class="btn secondary">Export Settings</button>
+            <button id="importBtn" class="btn secondary">Import Settings</button>
+            <input type="file" id="importFile" accept=".json" style="display: none;">
+        </footer>
+    </div>
+    
+    <script src="options.js"></script>
+</body>
+</html>

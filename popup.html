@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dark Mode Pro</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="popup-container">
+        <div class="header">
+            <h1>Dark Mode Pro</h1>
+            <div class="status">
+                <label class="switch">
+                    <input type="checkbox" id="toggleSwitch">
+                    <span class="slider"></span>
+                </label>
+                <span id="statusText">Enabled</span>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <div class="control-group">
+                <label for="brightness">Brightness</label>
+                <input type="range" id="brightness" min="50" max="150" value="100">
+                <span id="brightnessValue">100%</span>
+            </div>
+            
+            <div class="control-group">
+                <label for="contrast">Contrast</label>
+                <input type="range" id="contrast" min="50" max="150" value="100">
+                <span id="contrastValue">100%</span>
+            </div>
+            
+            <div class="control-group">
+                <label for="sepia">Sepia</label>
+                <input type="range" id="sepia" min="0" max="100" value="0">
+                <span id="sepiaValue">0%</span>
+            </div>
+            
+            <div class="control-group">
+                <label for="grayscale">Grayscale</label>
+                <input type="range" id="grayscale" min="0" max="100" value="0">
+                <span id="grayscaleValue">0%</span>
+            </div>
+        </div>
+        
+        <div class="actions">
+            <button id="applyBtn" class="btn primary">Apply</button>
+            <button id="resetBtn" class="btn secondary">Reset</button>
+            <button id="optionsBtn" class="btn secondary">Options</button>
+        </div>
+        
+        <div class="footer">
+            <small>Click the extension toggle to enable for this site</small>
+        </div>
+    </div>
+    
+    <script src="popup.js"></script>
+</body>
+</html>
